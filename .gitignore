@@ -1,23 +1,22 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Python
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
+# Node
+frontend/node_modules/
+node_modules/
+dist/
+build/
+.vite/
 
-# testing
-/coverage
+# Env files
+.env
+frontend/.env
+backend/.env
 
-# production
-/build
-
-# misc
-.DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Temp/runtime files
+backend/temp/
+*.log
